@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  elasticsearch:
+    uris: http://localhost:9200
+    # For security-enabled clusters later:
+    # username: elastic
+    # password: changeme
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false

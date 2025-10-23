@@ -1,0 +1,6 @@
+{ "index": { "_index": "dev-events", "_id": "1" } }
+{ "id":"1","ts":"2025-10-23T12:00:00Z","userId":"u1","category":"login","text":"user logged in from iOS","amount":0.0 }
+{ "index": { "_index": "dev-events", "_id": "2" } }
+{ "id":"2","ts":"2025-10-23T12:05:00Z","userId":"u2","category":"purchase","text":"bought a router","amount":4999.00 }
+{ "index": { "_index": "dev-events", "_id": "3" } }
+{ "id":"3","ts":"2025-10-23T12:10:00Z","userId":"u1","category":"purchase","text":"upgraded mesh kit","amount":12999.50 }
