@@ -1,11 +1,12 @@
 package com.codingkiddo.elasticsearchdemo.model;
 
+import java.time.Instant;
+
 import org.springframework.data.annotation.Id;
+import org.springframework.data.elasticsearch.annotations.DateFormat;
 import org.springframework.data.elasticsearch.annotations.Document;
 import org.springframework.data.elasticsearch.annotations.Field;
 import org.springframework.data.elasticsearch.annotations.FieldType;
-
-import java.time.Instant;
 
 @Document(indexName = "dev-events")
 public class DevEvent {
@@ -22,8 +23,12 @@ public class DevEvent {
     @Field(type = FieldType.Text)
     private String text;
 
-    @Field(type = FieldType.Date)
-    private Instant ts;
+    @Field(
+    		  type = FieldType.Date,
+    		  format = DateFormat.date_optional_time,
+    		  pattern = "uuuu-MM-dd'T'HH:mm:ss[.SSS]X"
+    		)
+    		private Instant ts;
 
     @Field(type = FieldType.Scaled_Float, scalingFactor = 100)
     private Double amount;
